@@ -1,0 +1,2007 @@
+{
+  "metadata": {
+    "relation_types": {
+      "组织/参与": 37,
+      "制作/生产": 43,
+      "位于/举办": 5,
+      "提出/阐释": 17,
+      "演变/转化": 10,
+      "师承/影响": 30,
+      "批评/回应": 13,
+      "属于/隶属": 12,
+      "著录/引证": 7,
+      "借鉴/吸收": 2,
+      "合作/共事": 4
+    }
+  },
+  "relations": [
+    {
+      "id": "R001",
+      "source": "P001",
+      "target": "E001",
+      "type": "组织/参与",
+      "evidence": "科尔是1851万国工业博览会的主要推动人与组织者",
+      "sources": [
+        "ch9/简介",
+        "ch9/水晶宫展览"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R002",
+      "source": "P002",
+      "target": "E001",
+      "type": "组织/参与",
+      "evidence": "阿尔伯特亲王与科尔共同策划1851年博览会",
+      "sources": [
+        "ch9/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R003",
+      "source": "P003",
+      "target": "E002",
+      "type": "制作/生产",
+      "evidence": "帕克斯顿基于温室设计经验提出铁与玻璃建筑方案",
+      "sources": [
+        "ch9/水晶宫展览"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R004",
+      "source": "E002",
+      "target": "E001",
+      "type": "位于/举办",
+      "evidence": "万国工业博览会在水晶宫举办",
+      "sources": [
+        "ch9/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R005",
+      "source": "E001",
+      "target": "G002",
+      "type": "位于/举办",
+      "evidence": "博览会场馆位于伦敦海德公园",
+      "sources": [
+        "ch9/水晶宫展览"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R006",
+      "source": "P001",
+      "target": "I004",
+      "type": "组织/参与",
+      "evidence": "科尔1847年创建萨默利艺术产品公司",
+      "sources": [
+        "ch9/费列克斯·萨默利的艺术产品公司"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R007",
+      "source": "P001",
+      "target": "W007",
+      "type": "组织/参与",
+      "evidence": "科尔1849年创办《设计与制造学报》",
+      "sources": [
+        "ch9/水晶宫展览"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R008",
+      "source": "P013",
+      "target": "W007",
+      "type": "组织/参与",
+      "evidence": "瑞德格瑞福担任《设计与制造学报》主编",
+      "sources": [
+        "ch9/水晶宫展览"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R009",
+      "source": "P004",
+      "target": "W003",
+      "type": "制作/生产",
+      "evidence": "普金1836年出版《对照》",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R010",
+      "source": "P004",
+      "target": "W004",
+      "type": "制作/生产",
+      "evidence": "普金1841年出版《尖顶或基督教建筑的真正原理》",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R011",
+      "source": "P004",
+      "target": "A008",
+      "type": "制作/生产",
+      "evidence": "普金与巴里合作设计哥特复兴风格议会大厦",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R012",
+      "source": "P026",
+      "target": "A008",
+      "type": "制作/生产",
+      "evidence": "巴里与普金合作设计议会大厦",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R013",
+      "source": "P004",
+      "target": "C007",
+      "type": "提出/阐释",
+      "evidence": "普金倡导哥特风格的整体回归，强调精神内涵与结构完整性",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R014",
+      "source": "C007",
+      "target": "A008",
+      "type": "演变/转化",
+      "evidence": "哥特复兴风格在议会大厦中得到充分体现",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R015",
+      "source": "P004",
+      "target": "P008",
+      "type": "师承/影响",
+      "evidence": "普金的原则得到拉斯金等维多利亚设计评论家的支持；拉斯金《威尼斯之石》延续普金关于哥特艺术的论断",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴",
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R016",
+      "source": "P004",
+      "target": "P009",
+      "type": "师承/影响",
+      "evidence": "普金的原则得到莫里斯的支持；莫里斯受拉斯金影响",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴",
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R017",
+      "source": "P010",
+      "target": "P008",
+      "type": "师承/影响",
+      "evidence": "卡莱尔关于工业化的批评强烈影响了拉斯金",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R018",
+      "source": "P010",
+      "target": "W010",
+      "type": "制作/生产",
+      "evidence": "卡莱尔1829年发表《时代的标志》",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R019",
+      "source": "P010",
+      "target": "C011",
+      "type": "提出/阐释",
+      "evidence": "卡莱尔在《时代的标志》中提出“机械时代”概念",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R020",
+      "source": "P008",
+      "target": "C003",
+      "type": "提出/阐释",
+      "evidence": "拉斯金在《建筑的七盏灯》中提出材料的诚实",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R021",
+      "source": "P008",
+      "target": "C004",
+      "type": "提出/阐释",
+      "evidence": "拉斯金提出手工艺的道德，反对机器取代技工",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R022",
+      "source": "P008",
+      "target": "C012",
+      "type": "提出/阐释",
+      "evidence": "拉斯金在《威尼斯之石·哥特艺术的本质》中批判劳动分工",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R023",
+      "source": "P008",
+      "target": "W008",
+      "type": "制作/生产",
+      "evidence": "拉斯金1849年出版《建筑的七盏灯》",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R024",
+      "source": "P008",
+      "target": "W009",
+      "type": "制作/生产",
+      "evidence": "拉斯金1853年出版《威尼斯之石》",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R025",
+      "source": "P008",
+      "target": "W014",
+      "type": "制作/生产",
+      "evidence": "拉斯金1862年出版《给未来者言》",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R026",
+      "source": "P008",
+      "target": "I010",
+      "type": "组织/参与",
+      "evidence": "拉斯金1871年成立圣乔治公会",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R027",
+      "source": "P008",
+      "target": "I008",
+      "type": "组织/参与",
+      "evidence": "拉斯金在伦敦工人学院教授制图与设计",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R028",
+      "source": "P008",
+      "target": "C012",
+      "type": "批评/回应",
+      "evidence": "拉斯金间接批评亚当·斯密《国富论》中的劳动分工观点",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R029",
+      "source": "P008",
+      "target": "M001",
+      "type": "师承/影响",
+      "evidence": "拉斯金是艺术与手工艺运动的精神导师",
+      "sources": [
+        "ch10/简介",
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R030",
+      "source": "P010",
+      "target": "M001",
+      "type": "师承/影响",
+      "evidence": "卡莱尔通过影响拉斯金间接影响艺术与手工艺运动",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R031",
+      "source": "P009",
+      "target": "M001",
+      "type": "组织/参与",
+      "evidence": "莫里斯是艺术与手工艺运动的核心人物",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R032",
+      "source": "P009",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "莫里斯1861年成立莫里斯-马歇尔-福克纳公司（后称莫里斯公司）",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R033",
+      "source": "P020",
+      "target": "A004",
+      "type": "制作/生产",
+      "evidence": "韦伯1859年为莫里斯设计红屋",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R034",
+      "source": "P020",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "韦伯是莫里斯公司核心成员与主要家具设计者",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R035",
+      "source": "P021",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "伯恩-琼斯是莫里斯公司核心合作者",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R036",
+      "source": "P022",
+      "target": "I009",
+      "type": "组织/参与",
+      "evidence": "罗塞蒂是拉斐尔前派兄弟会核心成员",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R037",
+      "source": "P022",
+      "target": "P009",
+      "type": "师承/影响",
+      "evidence": "罗塞蒂等拉斐尔前派画家影响了莫里斯",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R038",
+      "source": "P022",
+      "target": "M004",
+      "type": "属于/隶属",
+      "evidence": "罗塞蒂属于拉斐尔前派",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R039",
+      "source": "P021",
+      "target": "M004",
+      "type": "属于/隶属",
+      "evidence": "伯恩-琼斯受拉斐尔前派影响并采用其主题",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R040",
+      "source": "P009",
+      "target": "C010",
+      "type": "提出/阐释",
+      "evidence": "莫里斯1877年演讲《次要艺术》提出打破美术与装饰艺术等级",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R041",
+      "source": "C010",
+      "target": "M001",
+      "type": "演变/转化",
+      "evidence": "“次要艺术”理念成为艺术与手工艺运动的核心理念",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R042",
+      "source": "P009",
+      "target": "W011",
+      "type": "制作/生产",
+      "evidence": "莫里斯1893年出版乌托邦小说《乌有乡消息》",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R043",
+      "source": "P009",
+      "target": "P014",
+      "type": "师承/影响",
+      "evidence": "马克穆多受莫里斯演讲与写作的影响",
+      "sources": [
+        "ch10/简介",
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R044",
+      "source": "P008",
+      "target": "P014",
+      "type": "师承/影响",
+      "evidence": "拉斯金对马克穆多的影响大于莫里斯，马克穆多追随《福斯·克拉维基亚》",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R045",
+      "source": "P014",
+      "target": "I006",
+      "type": "组织/参与",
+      "evidence": "马克穆多1882年成立世纪行会",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R046",
+      "source": "P014",
+      "target": "W015",
+      "type": "制作/生产",
+      "evidence": "马克穆多1883年设计《雷恩市教堂》扉页",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R047",
+      "source": "P025",
+      "target": "W015",
+      "type": "著录/引证",
+      "evidence": "佩夫斯纳将马克穆多扉页视为新艺术早期例子",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R048",
+      "source": "W015",
+      "target": "M003",
+      "type": "属于/隶属",
+      "evidence": "《雷恩市教堂》扉页被一些学者视为新艺术早期案例",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R049",
+      "source": "P014",
+      "target": "P015",
+      "type": "师承/影响",
+      "evidence": "沃塞深受马克穆多影响",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R050",
+      "source": "G005",
+      "target": "C006",
+      "type": "演变/转化",
+      "evidence": "1862年伦敦国际博览会日本庭院使日本美学进入英国设计视野",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R051",
+      "source": "C006",
+      "target": "M002",
+      "type": "师承/影响",
+      "evidence": "日本美学使艺术运动设计师厌恶笨重的维多利亚风格家具",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R052",
+      "source": "P016",
+      "target": "C006",
+      "type": "提出/阐释",
+      "evidence": "戈德温是最欣赏日本美学的英国设计师，关注抽象的空间与比例",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R053",
+      "source": "P017",
+      "target": "C005",
+      "type": "提出/阐释",
+      "evidence": "惠斯勒倡导“为艺术而艺术”哲学",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R054",
+      "source": "P028",
+      "target": "C005",
+      "type": "提出/阐释",
+      "evidence": "王尔德成为惠斯勒“为艺术而艺术”哲学的热心代言人",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R055",
+      "source": "P017",
+      "target": "A007",
+      "type": "制作/生产",
+      "evidence": "惠斯勒为利兰设计孔雀屋",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R056",
+      "source": "P028",
+      "target": "A007",
+      "type": "著录/引证",
+      "evidence": "王尔德在演讲中援引孔雀屋作为最好的色彩与装饰艺术范例",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R057",
+      "source": "P018",
+      "target": "A010",
+      "type": "制作/生产",
+      "evidence": "沃尔特·克兰为伊文斯设计《仙船》玩具书",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R058",
+      "source": "C006",
+      "target": "A010",
+      "type": "师承/影响",
+      "evidence": "《仙船》的强烈不对称构图与大胆用色显示日本版画影响",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R059",
+      "source": "P019",
+      "target": "C006",
+      "type": "借鉴/吸收",
+      "evidence": "比亚兹莱的纤弱女性形象反映其对日本版画的兴趣",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R060",
+      "source": "P005",
+      "target": "W002",
+      "type": "制作/生产",
+      "evidence": "森佩尔1852年出版《科学、工业与艺术》",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R061",
+      "source": "P005",
+      "target": "E001",
+      "type": "批评/回应",
+      "evidence": "森佩尔在《科学、工业与艺术》中批评水晶宫博览会风格杂乱混合",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R062",
+      "source": "P005",
+      "target": "C009",
+      "type": "提出/阐释",
+      "evidence": "森佩尔主张风格应从产品功能所需的基本原型演化而来",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R063",
+      "source": "P001",
+      "target": "P005",
+      "type": "组织/参与",
+      "evidence": "科尔雇用森佩尔为设计学校教师",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R064",
+      "source": "P001",
+      "target": "P006",
+      "type": "组织/参与",
+      "evidence": "科尔雇用欧文·琼斯为设计学校教师",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R065",
+      "source": "P006",
+      "target": "W001",
+      "type": "制作/生产",
+      "evidence": "欧文·琼斯1856年出版《装饰法则》",
+      "sources": [
+        "ch9/欧文·琼斯与《装饰法则》"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R066",
+      "source": "P006",
+      "target": "W013",
+      "type": "制作/生产",
+      "evidence": "欧文·琼斯1834—1845年参与合著《阿尔汉布拉宫》",
+      "sources": [
+        "ch9/欧文·琼斯与《装饰法则》"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R067",
+      "source": "P006",
+      "target": "C001",
+      "type": "提出/阐释",
+      "evidence": "《装饰法则》构建了一套装饰应用法则",
+      "sources": [
+        "ch9/欧文·琼斯与《装饰法则》"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R068",
+      "source": "W001",
+      "target": "P009",
+      "type": "师承/影响",
+      "evidence": "《装饰法则》是从复古主义过渡到现代设计的重要著作，影响了包括莫里斯时代的 designers",
+      "sources": [
+        "ch9/欧文·琼斯与《装饰法则》"
+      ],
+      "verified": false
+    },
+    {
+      "id": "R069",
+      "source": "P005",
+      "target": "P007",
+      "type": "师承/影响",
+      "evidence": "德雷瑟是森佩尔设计学校的学生，其装饰观念与森佩尔思想相得益彰",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论",
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R070",
+      "source": "P006",
+      "target": "P007",
+      "type": "师承/影响",
+      "evidence": "德雷瑟为《装饰法则》绘制植物花卉图谱，其思想与琼斯不谋而合",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R071",
+      "source": "P007",
+      "target": "W005",
+      "type": "制作/生产",
+      "evidence": "德雷瑟1862年出版《装饰艺术》",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R072",
+      "source": "P007",
+      "target": "W006",
+      "type": "制作/生产",
+      "evidence": "德雷瑟1886年出版《现代装饰品》",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R073",
+      "source": "P007",
+      "target": "A002",
+      "type": "制作/生产",
+      "evidence": "德雷瑟1880年为James Dixon & Sons设计电镀茶具",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R074",
+      "source": "P007",
+      "target": "A003",
+      "type": "制作/生产",
+      "evidence": "德雷瑟1879—1881年为Hukin & Heath设计敞口葡萄酒壶",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R075",
+      "source": "G005",
+      "target": "P007",
+      "type": "师承/影响",
+      "evidence": "德雷瑟1876年作为英国政府代表出访日本，日本艺术影响其简洁设计风格",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R076",
+      "source": "P007",
+      "target": "C009",
+      "type": "提出/阐释",
+      "evidence": "德雷瑟从功能出发考虑把手角度，外形根据顺应性理论设计",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R077",
+      "source": "P007",
+      "target": "P004",
+      "type": "批评/回应",
+      "evidence": "德雷瑟反对普金认为特定时代装饰具有不可超越价值的原教旨主义观念",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R078",
+      "source": "P007",
+      "target": "P008",
+      "type": "批评/回应",
+      "evidence": "德雷瑟反对拉斯金认为特定时代装饰具有不可超越价值的观念",
+      "sources": [
+        "ch9/克里斯托弗·德雷瑟的艺术"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R079",
+      "source": "P001",
+      "target": "A001",
+      "type": "制作/生产",
+      "evidence": "科尔1846年设计素白骨瓷茶具，由明顿公司生产",
+      "sources": [
+        "ch9/费列克斯·萨默利的艺术产品公司"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R080",
+      "source": "P001",
+      "target": "A009",
+      "type": "制作/生产",
+      "evidence": "科尔制作第一张圣诞贺卡",
+      "sources": [
+        "ch9/费列克斯·萨默利的艺术产品公司"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R081",
+      "source": "P001",
+      "target": "C002",
+      "type": "提出/阐释",
+      "evidence": "科尔创建萨默利艺术产品公司，主张将最好的艺术与日常用具结合",
+      "sources": [
+        "ch9/费列克斯·萨默利的艺术产品公司"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R082",
+      "source": "P011",
+      "target": "I002",
+      "type": "组织/参与",
+      "evidence": "威廉·戴斯在伦敦设计学校强调装饰设计",
+      "sources": [
+        "ch9/1835—1836年特选委员会与设计学校"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R083",
+      "source": "P012",
+      "target": "I002",
+      "type": "组织/参与",
+      "evidence": "范尼·麦克兰1843年任伦敦女子设计学校校长",
+      "sources": [
+        "ch9/1835—1836年特选委员会与设计学校"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R084",
+      "source": "I001",
+      "target": "I002",
+      "type": "演变/转化",
+      "evidence": "设计学校的成立是特选委员会调查与建议的最重要成就",
+      "sources": [
+        "ch9/1835—1836年特选委员会与设计学校"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R085",
+      "source": "P001",
+      "target": "I003",
+      "type": "组织/参与",
+      "evidence": "科尔在世博会后推动建立产品博物馆，1857年改称南肯辛顿博物馆",
+      "sources": [
+        "ch9/水晶宫展览之后"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R086",
+      "source": "P005",
+      "target": "I003",
+      "type": "师承/影响",
+      "evidence": "森佩尔提出公众品位可通过装饰艺术博物馆提升，很可能是科尔建立博物馆的原因",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R087",
+      "source": "P005",
+      "target": "C009",
+      "type": "批评/回应",
+      "evidence": "森佩尔不认为低质量工业产品的成因在于机器的使用，区分机器应用的正确与错误方法",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R088",
+      "source": "P006",
+      "target": "E001",
+      "type": "批评/回应",
+      "evidence": "欧文·琼斯对水晶宫折中的设计风格表示不满",
+      "sources": [
+        "ch9/欧文·琼斯与《装饰法则》"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R089",
+      "source": "C008",
+      "target": "W007",
+      "type": "批评/回应",
+      "evidence": "《设计与制造学报》倡导扭转历史折中主义与视觉夸张混乱",
+      "sources": [
+        "ch9/水晶宫展览"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R090",
+      "source": "P004",
+      "target": "C008",
+      "type": "批评/回应",
+      "evidence": "普金批评制造商以装饰手法滥用复兴风格",
+      "sources": [
+        "ch9/A. W.N. 普金与哥特风格的复兴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R091",
+      "source": "P001",
+      "target": "C008",
+      "type": "批评/回应",
+      "evidence": "科尔倾向简约设计，反对历史风格的花哨混搭",
+      "sources": [
+        "ch9/费列克斯·萨默利的艺术产品公司"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R092",
+      "source": "E001",
+      "target": "G003",
+      "type": "师承/影响",
+      "evidence": "水晶宫开启了国外的一系列展览，使法国确信展览能成为民族身份的号召",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R093",
+      "source": "E001",
+      "target": "G004",
+      "type": "师承/影响",
+      "evidence": "南肯辛顿博物馆与设计学校激励德国等国家创办类似机构",
+      "sources": [
+        "ch11/简介",
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R094",
+      "source": "I003",
+      "target": "I011",
+      "type": "演变/转化",
+      "evidence": "德国应用艺术博物馆遵循伦敦南肯辛顿博物馆的先例",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R095",
+      "source": "P029",
+      "target": "W001",
+      "type": "批评/回应",
+      "evidence": "拉贝德《关于艺术与产业的联合》抱怨法国装饰艺术与工业生产隔离",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R096",
+      "source": "P029",
+      "target": "I012",
+      "type": "师承/影响",
+      "evidence": "拉贝德主张应用艺术与制造结合，德国人1907年成立德意志制造联盟实现这一关系",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R097",
+      "source": "P023",
+      "target": "M003",
+      "type": "师承/影响",
+      "evidence": "谢雷特的现代海报风格影响了劳特累克、穆查、斯泰因勒等新艺术艺术家",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R098",
+      "source": "P030",
+      "target": "C009",
+      "type": "批评/回应",
+      "evidence": "莱辛反对历史经典对现代设计的作用，强调现代工业生产流程",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R099",
+      "source": "P005",
+      "target": "G004",
+      "type": "师承/影响",
+      "evidence": "德国1876年艺术与工业博览会观察者依据森佩尔理论提出文艺复兴作为民族风格基础",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R100",
+      "source": "P031",
+      "target": "E001",
+      "type": "著录/引证",
+      "evidence": "《世界设计史》第9—11章系统记述水晶宫博览会与设计改革",
+      "sources": [
+        "corpus/metadata"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R101",
+      "source": "P009",
+      "target": "P008",
+      "type": "师承/影响",
+      "evidence": "莫里斯受拉斯金著作影响，逐渐相信政治参与对设计实践不可或缺",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R102",
+      "source": "P009",
+      "target": "P032",
+      "type": "属于/隶属",
+      "evidence": "莫里斯作为设计师同时也是英国社会主义活动家",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R103",
+      "source": "P025",
+      "target": "P009",
+      "type": "著录/引证",
+      "evidence": "佩夫斯纳《现代运动的先驱》叙述从威廉·莫里斯到格罗皮乌斯",
+      "sources": [
+        "ch9/参考文献"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R104",
+      "source": "M001",
+      "target": "M003",
+      "type": "演变/转化",
+      "evidence": "艺术与手工艺运动影响了新艺术运动，维也纳工作室等延续其组织模式",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R105",
+      "source": "I005",
+      "target": "I006",
+      "type": "演变/转化",
+      "evidence": "莫里斯公司的多方面实践为世纪行会等其他工作室树立榜样",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R106",
+      "source": "P013",
+      "target": "A001",
+      "type": "合作/共事",
+      "evidence": "瑞德格瑞福等学院派画家参与萨默利艺术产品公司的设计",
+      "sources": [
+        "ch9/费列克斯·萨默利的艺术产品公司"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R107",
+      "source": "P011",
+      "target": "I004",
+      "type": "合作/共事",
+      "evidence": "威廉·戴斯参与萨默利艺术产品公司的设计",
+      "sources": [
+        "ch9/费列克斯·萨默利的艺术产品公司"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R108",
+      "source": "G001",
+      "target": "E001",
+      "type": "位于/举办",
+      "evidence": "万国工业博览会在伦敦举办",
+      "sources": [
+        "ch9/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R109",
+      "source": "P007",
+      "target": "M002",
+      "type": "属于/隶属",
+      "evidence": "德莱赛也是艺术运动 designers 之一",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R110",
+      "source": "P014",
+      "target": "M002",
+      "type": "属于/隶属",
+      "evidence": "马克穆多的作品被视为艺术运动的一部分",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R111",
+      "source": "P027",
+      "target": "W012",
+      "type": "制作/生产",
+      "evidence": "伊斯特莱克1867年出版《家居品位指导》",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R112",
+      "source": "P008",
+      "target": "W012",
+      "type": "师承/影响",
+      "evidence": "《家居品位指导》传播拉斯金价值观中的材料诚实与设计简洁性",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R113",
+      "source": "P009",
+      "target": "A005",
+      "type": "制作/生产",
+      "evidence": "莫里斯公司生产萨塞克斯椅系列",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R114",
+      "source": "P009",
+      "target": "I003",
+      "type": "制作/生产",
+      "evidence": "莫里斯公司1867年为南肯辛顿博物馆绿色餐厅进行装饰",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R115",
+      "source": "P009",
+      "target": "C003",
+      "type": "提出/阐释",
+      "evidence": "莫里斯呼应拉斯金材料诚实的理念",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": false
+    },
+    {
+      "id": "R116",
+      "source": "M004",
+      "target": "M001",
+      "type": "师承/影响",
+      "evidence": "拉斐尔前派的中世纪精神影响了艺术与手工艺运动",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R117",
+      "source": "W001",
+      "target": "M003",
+      "type": "师承/影响",
+      "evidence": "《装饰法则》对几何结构与自然法则的强调影响了新艺术运动",
+      "sources": [
+        "ch9/欧文·琼斯与《装饰法则》"
+      ],
+      "verified": false
+    },
+    {
+      "id": "R118",
+      "source": "P025",
+      "target": "M003",
+      "type": "著录/引证",
+      "evidence": "佩夫斯纳将马克穆多扉页视为新艺术早期例子的论断影响广泛",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R119",
+      "source": "E001",
+      "target": "C006",
+      "type": "演变/转化",
+      "evidence": "水晶宫展览及后继展览使世界文化全景与日本设计进入英国视野",
+      "sources": [
+        "ch9/欧文·琼斯与《装饰法则》",
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R120",
+      "source": "P005",
+      "target": "C001",
+      "type": "批评/回应",
+      "evidence": "森佩尔反对脱离产品的装饰，与装饰规则概念形成对话",
+      "sources": [
+        "ch9/戈特弗里德·森佩尔的理论"
+      ],
+      "verified": false
+    },
+    {
+      "id": "R121",
+      "source": "P033",
+      "target": "E003",
+      "type": "组织/参与",
+      "evidence": "拿破仑三世指导法国1855年第一次世界博览会",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R122",
+      "source": "P033",
+      "target": "E004",
+      "type": "组织/参与",
+      "evidence": "拿破仑三世在1867年博览会中关注贫民生活与廉价设计",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R123",
+      "source": "P034",
+      "target": "G006",
+      "type": "制作/生产",
+      "evidence": "奥斯曼负责拿破仑三世时期巴黎现代化改造",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R124",
+      "source": "P035",
+      "target": "A011",
+      "type": "制作/生产",
+      "evidence": "埃菲尔构想1889年博览会铁塔",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R125",
+      "source": "P036",
+      "target": "A012",
+      "type": "制作/生产",
+      "evidence": "杜特与康泰明合作设计机械馆",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R126",
+      "source": "P037",
+      "target": "A012",
+      "type": "制作/生产",
+      "evidence": "康泰明与杜特合作设计机械馆",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R127",
+      "source": "P038",
+      "target": "A013",
+      "type": "制作/生产",
+      "evidence": "布洛瓦与埃菲尔合作设计蓬马歇钢铁玻璃室内",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R128",
+      "source": "P035",
+      "target": "A013",
+      "type": "制作/生产",
+      "evidence": "埃菲尔与布洛瓦合作设计蓬马歇室内",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R129",
+      "source": "P039",
+      "target": "W025",
+      "type": "组织/参与",
+      "evidence": "查顿1833年创办法国《如画杂志》",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R130",
+      "source": "P023",
+      "target": "P040",
+      "type": "师承/影响",
+      "evidence": "劳特累克使用谢雷特探索的技术效果如点画法",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R131",
+      "source": "P040",
+      "target": "A014",
+      "type": "制作/生产",
+      "evidence": "劳特累克1891年创作《红磨坊》海报",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R132",
+      "source": "P041",
+      "target": "C013",
+      "type": "提出/阐释",
+      "evidence": "斯泰因勒作为社会主义者关注社会主题，受左拉现实主义影响",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R133",
+      "source": "P023",
+      "target": "P042",
+      "type": "师承/影响",
+      "evidence": "谢雷特影响了穆查等新艺术海报艺术家",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R134",
+      "source": "P023",
+      "target": "P041",
+      "type": "师承/影响",
+      "evidence": "斯泰因勒作为同时期重要海报艺术家受谢雷特影响",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": false
+    },
+    {
+      "id": "R135",
+      "source": "P043",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "威廉·德·摩根是莫里斯公司早期彩绘玻璃工作者",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R136",
+      "source": "P044",
+      "target": "I007",
+      "type": "组织/参与",
+      "evidence": "科布登-桑德森提议成立艺术与手工艺展览协会",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R137",
+      "source": "P045",
+      "target": "W017",
+      "type": "制作/生产",
+      "evidence": "戴依1887年出版《图案解析》",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R138",
+      "source": "P045",
+      "target": "W018",
+      "type": "制作/生产",
+      "evidence": "戴依1890年出版《装饰策划》",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R139",
+      "source": "P045",
+      "target": "W019",
+      "type": "制作/生产",
+      "evidence": "戴依1892年出版《装饰中的自然》",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R140",
+      "source": "P046",
+      "target": "W020",
+      "type": "制作/生产",
+      "evidence": "塔伯特1868年出版《应用于家具、金属加工和家庭装饰的哥特形式》",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R141",
+      "source": "P047",
+      "target": "W016",
+      "type": "制作/生产",
+      "evidence": "怀亚特1851—1853年分部出版《十九世纪工业艺术》",
+      "sources": [
+        "ch9/大众传媒的成长"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R142",
+      "source": "P048",
+      "target": "A010",
+      "type": "制作/生产",
+      "evidence": "伊文斯作为彩色印刷商与克兰合作玩具书",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R143",
+      "source": "P048",
+      "target": "P049",
+      "type": "合作/共事",
+      "evidence": "伊文斯与格林纳威合作儿童书籍插图",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R144",
+      "source": "P048",
+      "target": "P050",
+      "type": "合作/共事",
+      "evidence": "伊文斯与凯迪克合作儿童书籍插图",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R145",
+      "source": "C006",
+      "target": "P049",
+      "type": "师承/影响",
+      "evidence": "格林纳威作品中的日本影响体现在人物长礼服与樱花插图",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R146",
+      "source": "P051",
+      "target": "I006",
+      "type": "组织/参与",
+      "evidence": "希文·伊米奇与马克穆多共同成立世纪行会",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R147",
+      "source": "P052",
+      "target": "I008",
+      "type": "组织/参与",
+      "evidence": "F. D. 莫里斯1854年创立伦敦工人学院",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R148",
+      "source": "P053",
+      "target": "I009",
+      "type": "属于/隶属",
+      "evidence": "福特·马多克斯·布朗是拉斐尔前派成员",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R149",
+      "source": "P053",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "马多克斯·布朗加入莫里斯公司",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R150",
+      "source": "P053",
+      "target": "I008",
+      "type": "组织/参与",
+      "evidence": "马多克斯·布朗在伦敦工人学院授课",
+      "sources": [
+        "ch10/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R151",
+      "source": "P054",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "梅·莫里斯负责莫里斯公司刺绣工作室",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R152",
+      "source": "P055",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "约翰·亨利·戴勒负责莫里斯公司挂毯图案",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R153",
+      "source": "P056",
+      "target": "I005",
+      "type": "组织/参与",
+      "evidence": "乔治·杰克是莫里斯公司家具设计师",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R154",
+      "source": "P057",
+      "target": "I015",
+      "type": "组织/参与",
+      "evidence": "维纳·西门子是西门子-哈尔斯克公司创办人之一",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R155",
+      "source": "P057",
+      "target": "C009",
+      "type": "制作/生产",
+      "evidence": "西门子1866年发明发电机，开启廉价电力时代",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R156",
+      "source": "P058",
+      "target": "I016",
+      "type": "组织/参与",
+      "evidence": "阿尔弗雷德·克虏伯领导克虏伯公司",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R157",
+      "source": "P059",
+      "target": "E004",
+      "type": "著录/引证",
+      "evidence": "格林哈尔希注意到1867年展览将焦点从风格转向设计社会目的",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R158",
+      "source": "P060",
+      "target": "G004",
+      "type": "著录/引证",
+      "evidence": "海斯科特注意到德国产品类别中技术进步与视觉风格寻求的巨大分歧",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R159",
+      "source": "P008",
+      "target": "W021",
+      "type": "制作/生产",
+      "evidence": "拉斯金1871年开始发行《福斯·克拉维基亚》",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R160",
+      "source": "W021",
+      "target": "P014",
+      "type": "师承/影响",
+      "evidence": "马克穆多热切追随拉斯金《福斯·克拉维基亚》每一期",
+      "sources": [
+        "ch10/世纪行会"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R161",
+      "source": "P009",
+      "target": "W022",
+      "type": "制作/生产",
+      "evidence": "莫里斯1877年发表《次要艺术》演讲",
+      "sources": [
+        "ch10/英国艺术与手工艺运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R162",
+      "source": "P029",
+      "target": "W023",
+      "type": "制作/生产",
+      "evidence": "拉贝德1856年出版《关于艺术与产业的联合》",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R163",
+      "source": "P029",
+      "target": "C014",
+      "type": "提出/阐释",
+      "evidence": "拉贝德主张以材料诚实与事实为基础的工业美学",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R164",
+      "source": "P023",
+      "target": "C016",
+      "type": "属于/隶属",
+      "evidence": "谢雷特笔下“可人儿”成为美好年代热情的象征",
+      "sources": [
+        "ch11/期刊、书籍和招贴"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R165",
+      "source": "P016",
+      "target": "C017",
+      "type": "提出/阐释",
+      "evidence": "戈德温为瓦特设计盎格鲁-日本客厅系列家具",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R166",
+      "source": "P009",
+      "target": "I017",
+      "type": "组织/参与",
+      "evidence": "莫里斯设立凯尔姆斯哥特印刷厂",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R167",
+      "source": "P018",
+      "target": "C006",
+      "type": "借鉴/吸收",
+      "evidence": "克兰受日本木版印刷影响，玩具书显示日本版画影响",
+      "sources": [
+        "ch10/新的美学与书籍插图"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R168",
+      "source": "P045",
+      "target": "M002",
+      "type": "属于/隶属",
+      "evidence": "戴依是艺术运动设计师",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R169",
+      "source": "P046",
+      "target": "M002",
+      "type": "属于/隶属",
+      "evidence": "塔伯特是艺术运动家具设计师",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R170",
+      "source": "P047",
+      "target": "I008",
+      "type": "属于/隶属",
+      "evidence": "怀亚特作为艺术总监先驱，1848年已有匿名出版商使用“艺术总监”职位名",
+      "sources": [
+        "ch9/大众传媒的成长"
+      ],
+      "verified": false
+    },
+    {
+      "id": "R171",
+      "source": "E006",
+      "target": "C006",
+      "type": "演变/转化",
+      "evidence": "1862年伦敦国际博览会日本庭院展示阿礼国收藏，推动日本美学影响",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R172",
+      "source": "P001",
+      "target": "E006",
+      "type": "组织/参与",
+      "evidence": "1862年伦敦国际博览会由亨利·科尔策划",
+      "sources": [
+        "ch10/艺术运动"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R173",
+      "source": "E007",
+      "target": "G004",
+      "type": "批评/回应",
+      "evidence": "德国板块在1876年费城百年博览会糟糕表现加强了对应用艺术的反思",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R174",
+      "source": "E008",
+      "target": "G008",
+      "type": "位于/举办",
+      "evidence": "1893年世界哥伦比亚博览会在芝加哥举办",
+      "sources": [
+        "ch13"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R175",
+      "source": "E005",
+      "target": "A011",
+      "type": "组织/参与",
+      "evidence": "埃菲尔铁塔是1889年博览会的象征性建筑",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R176",
+      "source": "E005",
+      "target": "A012",
+      "type": "组织/参与",
+      "evidence": "机械馆是1889年博览会的象征性建筑",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R177",
+      "source": "I014",
+      "target": "E001",
+      "type": "组织/参与",
+      "evidence": "德意志关税同盟州在水晶宫联合参展",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R178",
+      "source": "C018",
+      "target": "I011",
+      "type": "演变/转化",
+      "evidence": "德国应用艺术协会推动实用艺术讨论",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R179",
+      "source": "C015",
+      "target": "G004",
+      "type": "属于/隶属",
+      "evidence": "创建期是德国经济繁荣时期",
+      "sources": [
+        "ch11/德国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "R180",
+      "source": "I013",
+      "target": "G006",
+      "type": "位于/举办",
+      "evidence": "蓬马歇百货位于巴黎",
+      "sources": [
+        "ch11/简介"
+      ],
+      "verified": true
+    }
+  ]
+}
