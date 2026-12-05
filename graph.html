@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>水晶宫博览会与维多利亚设计改革 · 知识图谱</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; background: #0f1419; color: #e8eaed; overflow: hidden; }
+  #header { position: fixed; top: 0; left: 0; right: 0; height: 64px; background: rgba(15,20,25,0.95); border-bottom: 1px solid #2a333d; display: flex; align-items: center; padding: 0 28px; z-index: 10; }
+  #header h1 { font-size: 18px; font-weight: 600; letter-spacing: 0.5px; }
+  #header .stats { margin-left: auto; display: flex; gap: 28px; font-size: 13px; color: #9aa5b1; }
+  #header .stats b { color: #4fc3f7; font-size: 16px; margin-right: 4px; }
+  #controls { position: fixed; top: 76px; left: 28px; z-index: 10; background: rgba(20,26,33,0.92); border: 1px solid #2a333d; border-radius: 8px; padding: 14px; max-width: 260px; }
+  #controls h3 { font-size: 13px; color: #8ab4f8; margin-bottom: 10px; font-weight: 600; }
+  .filter-item { display: flex; align-items: center; gap: 8px; font-size: 12px; margin: 6px 0; cursor: pointer; color: #c5cdd6; }
+  .filter-item input { accent-color: #4fc3f7; }
+  .filter-item .swatch { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  #legend { position: fixed; bottom: 24px; left: 28px; z-index: 10; background: rgba(20,26,33,0.92); border: 1px solid #2a333d; border-radius: 8px; padding: 14px; font-size: 11px; max-width: 240px; }
+  #legend h3 { font-size: 12px; color: #8ab4f8; margin-bottom: 8px; }
+  .legend-row { display: flex; align-items: center; gap: 8px; margin: 5px 0; color: #aab4bf; }
+  .legend-line { width: 18px; height: 2px; flex-shrink: 0; }
+  #detail { position: fixed; top: 76px; right: 28px; z-index: 10; width: 290px; background: rgba(20,26,33,0.95); border: 1px solid #2a333d; border-radius: 8px; padding: 18px; display: none; }
+  #detail h2 { font-size: 16px; color: #4fc3f7; margin-bottom: 8px; }
+  #detail .type { font-size: 11px; color: #8ab4f8; background: #1a2a3a; padding: 2px 8px; border-radius: 10px; display: inline-block; margin-bottom: 10px; }
+  #detail p { font-size: 12px; line-height: 1.6; color: #c5cdd6; margin-bottom: 12px; }
+  #detail .src { font-size: 11px; color: #7d8894; border-top: 1px solid #2a333d; padding-top: 10px; }
+  svg { display: block; }
+  .node { cursor: pointer; }
+  .node:hover circle { stroke: #fff; stroke-width: 2px; }
+  .link { stroke-opacity: 0.5; }
+  .label { font-size: 10px; fill: #c5cdd6; pointer-events: none; text-shadow: 0 0 3px #0f1419, 0 0 6px #0f1419; }
+</style>
+</head>
+<body>
+<div id="header">
+  <h1>水晶宫博览会与维多利亚设计改革（1830—1900）· 知识图谱</h1>
+  <div class="stats">
+    <span><b id="n-ent">158</b>知识实体</span>
+    <span><b id="n-rel">180</b>关系边</span>
+    <span><b>8</b>实体类型</span>
+    <span><b>11</b>关系类型</span>
+  </div>
+</div>
+<div id="controls">
+  <h3>实体类型筛选</h3>
+  <div id="type-filters"></div>
+</div>
+<div id="legend">
+  <h3>关系类型</h3>
+  <div id="rel-legend"></div>
+</div>
+<div id="detail"></div>
+<svg id="graph"></svg>
+
+<script>
+const COLORS = {
+  "人物": "#e57373", "概念/理论": "#64b5f6", "作品/器物": "#81c784",
+  "关键文献": "#ffb74d", "流派/运动": "#ba68c8", "机构/制度": "#4dd0e1",
+  "事件": "#f06292", "地点": "#a1887f"
+};
+const REL_COLORS = {
+  "师承/影响": "#e57373", "提出/阐释": "#64b5f6", "著录/引证": "#90a4ae",
+  "演变/转化": "#ffb74d", "批评/回应": "#f06292", "组织/参与": "#4dd0e1",
+  "制作/生产": "#81c784", "位于/举办": "#a1887f", "借鉴/吸收": "#ba68c8",
+  "合作/共事": "#4db6ac", "继承/发展": "#7986cb", "属于/隶属": "#78909c"
+};
+
+// Build filters / legend
+const fc = document.getElementById("type-filters");
+Object.entries(COLORS).forEach(([t, c]) => {
+  const d = document.createElement("label"); d.className = "filter-item";
+  d.innerHTML = `<input type="checkbox" checked data-type="${t}"><span class="swatch" style="background:${c}"></span>${t}`;
+  fc.appendChild(d);
+});
+const rl = document.getElementById("rel-legend");
+Object.entries(REL_COLORS).forEach(([t, c]) => {
+  const d = document.createElement("div"); d.className = "legend-row";
+  d.innerHTML = `<span class="legend-line" style="background:${c}"></span>${t}`;
+  rl.appendChild(d);
+});
+
+fetch("data/graph_data.json").then(r => r.json()).then(data => {
+  const width = window.innerWidth, height = window.innerHeight;
+  const svg = d3.select("#graph").attr("width", width).attr("height", height);
+  const container = svg.append("g");
+  const zoom = d3.zoom().scaleExtent([0.3, 5]).on("zoom", e => container.attr("transform", e.transform));
+  svg.call(zoom);
+
+  const nodes = data.nodes.map(d => ({...d}));
+  const links = data.links.map(d => ({...d}));
+  const sim = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(links).id(d => d.id).distance(d => d.type === "师承/影响" ? 130 : 100))
+    .force("charge", d3.forceManyBody().strength(-220))
+    .force("center", d3.forceCenter(width / 2, height / 2 + 20))
+    .force("collide", d3.forceCollide().radius(d => Math.max(12, d.radius + 5)))
+    .force("x", d3.forceX(width / 2).strength(0.03))
+    .force("y", d3.forceY(height / 2).strength(0.03));
+
+  const link = container.append("g").selectAll("line").data(links).enter().append("line")
+    .attr("class", "link")
+    .attr("stroke", d => REL_COLORS[d.type] || "#555")
+    .attr("stroke-width", d => d.type === "师承/影响" ? 1.6 : 1)
+    .attr("stroke-dasharray", d => d.verified === false ? "4,3" : null);
+
+  const node = container.append("g").selectAll("g").data(nodes).enter().append("g")
+    .attr("class", "node")
+    .call(d3.drag()
+      .on("start", (e, d) => { if (!e.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
+      .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; })
+      .on("end", (e, d) => { if (!e.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }));
+
+  node.append("circle")
+    .attr("r", d => d.radius)
+    .attr("fill", d => COLORS[d.type] || "#888")
+    .attr("stroke", "#0f1419")
+    .attr("stroke-width", 1);
+
+  const label = container.append("g").selectAll("text").data(nodes).enter().append("text")
+    .attr("class", "label")
+    .attr("text-anchor", "middle")
+    .attr("dy", d => d.radius + 12)
+    .text(d => d.name.length > 10 ? d.name.slice(0, 9) + "…" : d.name);
+
+  node.on("click", (e, d) => {
+    e.stopPropagation();
+    const det = document.getElementById("detail");
+    det.style.display = "block";
+    det.innerHTML = `<h2>${d.name}</h2><span class="type">${d.type}</span>
+      <p>${d.desc || "无描述"}</p>
+      <div class="src"><b>出处</b><br>${(d.sources || []).join("<br>")}</div>
+      <div class="src" style="border:none;margin-top:8px"><b>度数</b> ${d.degree} · <b>核验</b> ${d.verified ? "已核验" : "待核验"}</div>`;
+  });
+  svg.on("click", () => document.getElementById("detail").style.display = "none");
+
+  sim.on("tick", () => {
+    link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
+        .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
+    node.attr("transform", d => `translate(${d.x},${d.y})`);
+    label.attr("x", d => d.x).attr("y", d => d.y);
+  });
+
+  // filters
+  document.querySelectorAll("#type-filters input").forEach(cb => {
+    cb.addEventListener("change", () => {
+      const active = new Set([...document.querySelectorAll("#type-filters input:checked")].map(x => x.dataset.type));
+      node.style("display", d => active.has(d.type) ? null : "none");
+      label.style("display", d => active.has(d.type) ? null : "none");
+      link.style("display", d => active.has(d.source.type) && active.has(d.target.type) ? null : "none");
+    });
+  });
+
+  document.getElementById("n-ent").textContent = nodes.length;
+  document.getElementById("n-rel").textContent = links.length;
+});
+</script>
+</body>
+</html>
